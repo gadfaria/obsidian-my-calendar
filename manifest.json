@@ -1,0 +1,10 @@
+{
+	"id": "my-calendar",
+	"name": "My Calendar",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "A calendar sidebar plugin that shows tasks from your notes",
+	"author": "Gabriel Faria",
+	"authorUrl": "https://www.gadfaria.com/",
+	"isDesktopOnly": false
+}
