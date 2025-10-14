@@ -190,6 +190,22 @@
   }
 }
 
+.calendar-task-indicator-completed {
+  color: var(--color-green) !important;
+  animation: completedPulse 2s infinite;
+}
+
+@keyframes completedPulse {
+  0%, 100% { 
+    opacity: 1; 
+    transform: scale(1); 
+  }
+  50% { 
+    opacity: 0.8; 
+    transform: scale(1.1); 
+  }
+}
+
 .calendar-day-today .calendar-task-indicator {
   color: var(--text-on-accent);
 }

@@ -261,6 +261,12 @@ class CalendarView extends ItemView {
         if (dayTasks.length > 0) {
           const indicator = dayEl.createDiv("calendar-task-indicator");
           indicator.textContent = "•";
+          
+          // Check if all tasks are completed
+          const allCompleted = dayTasks.every(task => task.completed);
+          if (allCompleted) {
+            indicator.addClass("calendar-task-indicator-completed");
+          }
         }
 
         // Add click handler to show tasks - Clone the date to avoid closure issues
